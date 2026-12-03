@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пошук фільмів</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1 class="logo">🎬 Пошук фільмів</h1>
+        <form id="search-form">
+            <input id="search-input" type="text" placeholder="Назва фільму..." autocomplete="off">
+            <button type="submit">Шукати</button>
+        </form>
+    </header>
+
+    <p id="status-message"></p>
+    <main id="movies-grid"></main>
+
+    <div id="modal" class="hidden">
+        <div class="modal-content">
+            <button id="close-modal">✕</button>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="./js/app.js"></script>
+</body>
+</html>
